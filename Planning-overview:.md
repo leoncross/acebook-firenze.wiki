@@ -17,3 +17,9 @@ Consider what tech to use
 - postgress (DB)
 - jquery (front end?)
 
+Planning principles
+- break features down into small pieces
+- document full product development
+- each task has a definition of done (DoD)
+- each task is estimated (complexity)
+- learning goals estimated by time
