@@ -17,7 +17,7 @@ DOD - acceptance criteria
 - users/id page - show bio information (boxes for age, bio textbox, location), has text box with has ability to post message to page, displays all posts, navigation buttons (home button, personal button, log out button). has edit bio button
 
 
-Create bio model:
+# Create bio model:
 - linked to User ID (1-1)
 - age (optional)
 - bio text box (optional)
