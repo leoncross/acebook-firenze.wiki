@@ -47,6 +47,8 @@ DOD - acceptance criteria
 - have default view pages
 - set up devise as default
 
-
-all tested
+# Tests, Code Quality, Code Style
+- Rubocop
+- Travis
+- 95% + pass rate on Rspec / capybara
 
