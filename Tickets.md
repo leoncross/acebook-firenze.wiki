@@ -16,8 +16,7 @@ DOD - acceptance criteria
 - home page - list of users, search bar for users
 - users/id page - show bio information (boxes for age, bio textbox, location), has text box with has ability to post message to page, displays all posts, navigation buttons (home button, personal button, log out button). has edit bio button
 
-
-# Create bio model:
+# Create bio model: (will be child of user model)
 - linked to User ID (1-1)
 - age (optional)
 - bio text box (optional)
@@ -31,7 +30,6 @@ DOD - acceptance criteria
 - username (unique) 
 - email address (unique)
 - id (unique)
-- bio id
 
 # Create post model:
 - post controller, post model,
@@ -49,5 +47,6 @@ DOD - acceptance criteria
 - have default view pages
 - set up devise as default
 
-# 
+
+all tested
 
