@@ -2,20 +2,19 @@
 
 _**Minimal Viable Product:**_
 
-Create an account
-- sign up (username, password, email, name)
 
-Login
-- username, password
-
-Own page
-- can edit details on the page
-- can show details on page
-- comment box
+Authentication
+- log in
+- log out
+- sign up
 
 Home page
-- list of all users
-- search for people
+- show all users
+- link to ID page
+- search by users
 
-Other peoples pages
-- comment on peoples pages
+User personal page
+- update personal bio
+- can have a post (by anyone)
+- post includes names (by), time(date), text, 
+
